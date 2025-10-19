@@ -1,0 +1,189 @@
+BÀI 1:
+1,giao dịch bán hàng-TPS
+dùng để ghi nhận và xử lí các giao dịch gặp lại hàng ngày , đảm bảo dữ liệu chính xác
+và cập nhật chính xác theo thời gian thực
+2,phân tích xu hướng kinh doanh-DSS
+giúp nhà quản lí phân tích dữ liệu, thử các mô hình, và đưa ra quyết định chiến lược
+dựa trên dữ liệu
+3,bảng tổng quan hiệu suất hàng tháng dành cho CEO-EIS
+cung cấp thông tin tóm lược, trực quan , dễ hiểu để hỗ trợ CEO năm bắt nhanh tình hình doanh nghiệp
+và đưa ra mô hình chiến lược
+
+BÀI 2:
+1,A-Waterfall
+- yêu cầu đã xác định rõ ràng , ổn định
+- phù hợp với dự án nhỏ và cừa , có quy trình phát triển tuần tự , dễ quản lí
+- các giai đoạn có thể được thực hiện tuần tự và rõ ràng
+2,B-Agile
+- yêu cầu thay đổi thường xuyên , cần phản hồi liên tục từ người dùng
+- dự án phát triển theo từng phiên bản nhỏ giúp cải thiện liên tục 
+- thích hợp cho ứng dụng di động vì giao diện và trải nghiệm người dùng (UI/UX) 
+thường phải thử nghiệm và chỉnh sửa nhiều 
+3,C-Spiral
+-dự án rất phức tạp , rủi ro cao , yêu cầu an toàn và bảo mật nghiêm ngặt
+-cho phép đánh gia rủi ro và kiểm thử sớm ở mỗi vòng lặp , giảm thiểu lỗi nghiêm trong
+- kết hợp ưu điểm của mô hình waterfall(có giai đoạn rõ ràng) và Prototyping(phản hồi sớm)
+
+BÀI 3:
+1,Con người(thông tin được lưu trữ và xử lí)
+-khách hàng: người đặt món qua ứng dụng
+-nhà hàng/quán ăn: cập nhật menu , xác nhận đơn hàng
+-tài xế : nhận đơn , vận chuyển món ăn đến khách
+- nhân viên quản trị hệ thống : giám sát hệ thống, xử lí sự cố , bảo trì hệ thông
+2,Dữ liệu(bước , quy tắc và luồng nghiệp vụ)
+-thông tin người dùng(tên , địa chỉ , sdt)
+- danh sách món ăn,giá cả,hình ảnh,khuyến mãi
+- đơn hàng , trạng thái giao hàng, đánh giá
+- dữ liệu thanh toán, lịch sử mua hàng
+3,Quy trình(bước , quy tắc và luồng nghiệp vụ )
+- đặt món -> xác nhận -> tài xế nhận đơn -> giao hàng -> thanh toan->đánh giá
+-quy trình xửa lí hoàn tiền , khuyến mãi , hỗ trợ
+- các quy trình tự động cập nhật trạng thái , thông báo qua app
+4,Phần mềm(chương trình và ứng dụng)
+-ứng dụng đặt món(moblie,app) cho khách hàng
+-ứng dụng quản lí đơn hàng cho nhà hàng và tài xế
+- hệ thống máy chủ (backend) xử lí dữ liệu , API kết nối, thuật toán gợi ý món ăn  
+5,Phần cứng(thiết bị vật lí)
+-máy chủ (server), thiết bị lưu trữ , hệ thống mạng
+- điện thoại thông minh của khách hàng , tài xế , nhà hàng
+- router , máy tính , thiết bị POS(máy thanh toán , in hóa đơn)
+
+BÀI4:
+1,Planning
+- xác định mục tiêu dự án
+-xác định phạm vi , nguồn lực và rủi ro có thể xảy ra
+- lập kế hoạch tiến độ , phân công cách thành viên
+2,Analysis
+- thu thập và phân tích yêu cầu người dùng: giáo viên , sinh viên , phòng đào tạo
+- mô tả các chức năng chính:điểm danh , xem lịch học , thống kê chuyên cần , xuất báo cáo
+- xác định đầu vào/ đầu ra dữ liệu, mô hình luồng dữ liệu, usecase diagram
+3,Design
+-thiết kế giao diện người dùng(UI) cho học sinh và giáo viên
+-thiết kế cơ sở dữ liệu: bảng sinh viên , lớp học , buổi học , điểm danh
+-thiết kế cấu trúc hệ thống: client-server , API, bảo mật tài khoản
+-chuẩn bị mô hình ERD và sơ đồ kiến trúc phần mềm
+4,Implementation
+-lập trình ứng dụng dựa trên thiết kế
+-xây dựng các module: đăng nhập , quản lí lớp họp, điểm danh , báo cáo
+- kết nối ứng dụng CSDL(MySQL,Firebase,...)
+5,Testing(kiểm thử)
+-kiểm tra tính năng tưng module và toàn hệ thống
+- thử nghiệm trên môi trường thật với người dùng giả lập
+- phát hiện và sửa lỗi (bug), đảm bảo hệ thông hoạt động ổn định
+6,Deployment&maintenance
+-triẻn khai ứng dụng cho giáo viên và học sinh (web hay app)
+- theo dõi , ghi nhận phản hồi người dùng, sửa lỗi , cập nhật
+- thực hiện bảo trì định kì : sao lưu dữ liệu , vá lỗi bảo mật , tối ưu hiệu năng
+
+BÀI 5:
+1,Planning(lập kế hoạch)
+*mục tiêu:xác định mục đích , phạm vi , nguồn lực và kế hoạch cho dự án
+* thực hiện:
+-mục tiêu hệ thống: xây dựng ứng dụng điểm danh bằng QR code giúp giảng viên
+và sinh viên thao tác nhanh , dữ liệu chính xác , giảm gian lận
+-phạm vi :
++ ứng dụng mobile cho sinh viên quét mã
++ web hoặc app cho giảng viên tạo buổi , quản lí lớp
++ dashboard cho phòng đào tạo xem báo cáo
+-nguồn lực :
++nhân sự L 1 project manager, 2 Developer, 1Tester , 1UI/UX Designer
++ thời gian : khoảng 3 tháng 
++ ngân sách : chi phí server, bảo trì , thiết bị thử nghiệm
+2,Requirement Alalysis(Phân tích yêu cầu)
+*Mục tiêu : hiểu rõ hệ thống cần làm gì và mô tả chức năng chính
+*Thực hiện:
+-Thu thập yêu cầu:
++Phỏng vấn giảng viên, sinh viên, phòng đào tạo.
++Quan sát quy trình điểm danh hiện tại.
+-Xác định tác nhân và chức năng (Use Case):
++Tác nhân	Chức năng chính (Use Case)
++Giảng viên	Tạo buổi học, sinh mã QR, quét mã, xem danh sách điểm danh
++Sinh viên	Đăng nhập, quét mã QR, xem lịch sử điểm danh
++Phòng đào tạo	Xem thống kê điểm danh, xuất báo cáo
+3.System Design (Thiết kế hệ thống)
+*Mục tiêu:Thiết kế cấu trúc logic của hệ thống để chuyển sang giai đoạn lập trình.
+*Thực hiện:
+-Thiết kế kiến trúc:
++Ứng dụng mobile (Android/iOS) ↔ API Server ↔ CSDL trung tâm.
++Module: Quản lý tài khoản, Quản lý lớp học, Điểm danh, Báo cáo.
+-Thiết kế cơ sở dữ liệu (CSDL):
++Bảng: SinhVien, GiangVien, LopHoc, BuoiHoc, DiemDanh, QRCode.
++Quan hệ: LopHoc có nhiều BuoiHoc; BuoiHoc có nhiều DiemDanh.
+-Thiết kế chi tiết:
++Sơ đồ lớp (Class Diagram) để thể hiện các đối tượng và mối quan hệ.
++Sơ đồ hoạt động (Activity Diagram) cho quy trình “Điểm danh bằng QR”.
+
+BÀI 6:
+| **Tình huống**                                                      | **Sơ đồ UML phù hợp**  |
+| ------------------------------------------------------------------- | ---------------------- |
+| **A.** Mô tả chức năng người dùng có thể thực hiện                  | **Use Case Diagram**   |
+| **B.** Mô tả lớp *NguoiDung*, *KhoaHoc*, *BaiHoc* và quan hệ        | **Class Diagram**      |
+| **C.** Mô tả luồng “bắt đầu → vào học → làm bài → hoàn thành”       | **Activity Diagram**   |
+| **D.** Mô tả cách hệ thống triển khai trên máy chủ, thiết bị        | **Deployment Diagram** |
+| **E.** Mô tả thứ tự tương tác giữa học viên và hệ thống khi nộp bài | **Sequence Diagram**   |
+
+BÀI 7:
+1. Planning (Lập kế hoạch)
+- Xác định mục tiêu: Xây dựng hệ thống giúp người dân đăng ký tiêm trực tuyến, giảm tải thủ tục giấy tờ, quản lý lịch tiêm khoa học.
+- Phạm vi dự án: Gồm phần web/app cho người dân và cổng quản trị cho trung tâm y tế.
+- Nguồn lực: 1 quản lý dự án, 2 lập trình viên, 1 kiểm thử, 1 thiết kế UI/UX.
+- Thời gian: 3–4 tháng.
+- Kết quả: Tài liệu kế hoạch dự án (Project Plan).
+2. Requirement Analysis (Phân tích yêu cầu)
+- Thu thập yêu cầu: Phỏng vấn cán bộ y tế, khảo sát người dân.
+- Xác định tác nhân và chức năng:
+ • Người dân: đăng ký, xem lịch tiêm, kiểm tra trạng thái.
+ • Trung tâm y tế: xác nhận đơn, xếp lịch, thống kê người đã tiêm/chưa tiêm.
+- Đầu ra: Tài liệu SRS (Software Requirement Specification) và Use Case Diagram thể hiện toàn bộ chức năng.
+3. System Design (Thiết kế hệ thống)
+- Thiết kế kiến trúc: Ứng dụng web/mobile ↔ máy chủ ↔ cơ sở dữ liệu.
+- Thiết kế cơ sở dữ liệu: Bảng NguoiDan, PhieuDangKy, LichTiem, TrangThaiTiem...
+- Thiết kế giao diện (UI): Form đăng ký, bảng lịch tiêm, dashboard cho trung tâm.
+- Thiết kế UML: Class Diagram, Activity Diagram.
+- Kết quả: Tài liệu thiết kế hệ thống (System Design Document).
+4. Implementation (Lập trình, triển khai mã nguồn)
+- Lập trình các module: Đăng ký, xác nhận, quản lý danh sách, gửi thông báo.
+- Kết nối cơ sở dữ liệu, xây dựng API cho web/mobile.
+- Tuân thủ bảo mật dữ liệu cá nhân.
+5. Testing (Kiểm thử)
+- Kiểm thử chức năng: Kiểm tra từng module (unit test).
+- Kiểm thử tích hợp: Đảm bảo các phần hoạt động ăn khớp.
+- Kiểm thử người dùng (UAT): Cho trung tâm và một nhóm người dân dùng thử.
+- Kết quả: Báo cáo lỗi và sửa lỗi hoàn chỉnh.
+6. Deployment & Maintenance (Triển khai & Bảo trì)
+- Triển khai hệ thống chính thức cho trung tâm y tế và người dân sử dụng.
+- Theo dõi hoạt động, hỗ trợ người dùng, cập nhật tính năng mới.
+- Bảo trì định kỳ: Sao lưu dữ liệu, vá lỗi bảo mật, tối ưu tốc độ.
+
+BÀI 8:
+1. Xác định các tác nhân và chức năng tương ứng
+Tác nhân	Chức năng chính
+Học viên	- Đăng ký tài khoản và khóa học.
+- Học online (xem bài giảng, làm bài tập).
+- Xem điểm và tiến độ học tập.
+Giảng viên	- Tạo và quản lý bài học, bài kiểm tra.
+- Nhập và cập nhật điểm số học viên.
+- Gửi thông báo hoặc phản hồi cho học viên.
+Admin (Quản trị hệ thống)	- Quản lý tài khoản người dùng (phân quyền học viên/giảng viên).
+- Theo dõi báo cáo, thống kê doanh thu, số lượng học viên.
+- Quản lý toàn bộ dữ liệu và hoạt động hệ thống.
+2. Phân loại hệ thống thông tin phù hợp
+Thành phần	Loại hệ thống thông tin	Giải thích
+Đăng ký và quản lý khóa học, điểm số	TPS (Transaction Processing System)	Xử lý các giao dịch hằng ngày: đăng ký học, cập nhật điểm, lưu kết quả.
+Báo cáo – thống kê kết quả học tập, doanh thu	MIS (Management Information System)	Tổng hợp dữ liệu từ TPS để tạo báo cáo định kỳ cho quản lý trung tâm.
+Phân tích hiệu quả khóa học, xu hướng học viên	DSS (Decision Support System)	Hỗ trợ nhà quản lý ra quyết định mở thêm khóa học, thay đổi lịch, giảng viên.
+3. Mô hình phát triển phần mềm phù hợp
+
+ Đề xuất mô hình: Agile (Phát triển linh hoạt)
+Lý do chọn:
+Yêu cầu đa dạng và dễ thay đổi (thêm chức năng học video, quiz, báo cáo...).
+Phản hồi người dùng thường xuyên (học viên và giảng viên dùng thử, góp ý).
+Có thể phát triển theo từng Sprint:
+Sprint 1: Module đăng ký học.
+Sprint 2: Module học & điểm số.
+Sprint 3: Dashboard quản lý.
+Phù hợp cho ứng dụng web hoặc mobile học trực tuyến, cần cập nhật liên tục.
+4. Ba sơ đồ UML sử dụng trong thiết kế
+Usecase Diagram
+Class Diagram
+Senquence Diagram
